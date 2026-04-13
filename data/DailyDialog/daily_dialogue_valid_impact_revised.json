@@ -1,0 +1,1338 @@
+{
+  "va_980_5": {
+    "affected_utterances": [
+      5,
+      6
+    ],
+    "other": {
+      "6": "The target utterance evokes happiness in Speaker B in utterance (6). Speaker A's offer to help with the bag and show Speaker B around Seattle is a warm and welcoming gesture. This kindness and willingness to make Speaker B feel comfortable and appreciated evoke happiness and gratitude in Speaker B, who responds positively, acknowledging Speaker A's generosity and expressing happiness at the prospect of exploring the city together."
+    }
+  },
+  "va_980_6": {
+    "affected_utterances": [
+      7
+    ],
+    "other": {
+      "7": "The target utterance evokes Speaker A's happiness in utterance (7). Speaker B's gratitude and appreciation make Speaker A feel happy and fulfilled. Speaker B's positive response to the hospitality offer and excitement about spending time together validate Speaker A's efforts to make them feel welcome. This positive feedback encourages Speaker A to continue with their plans and arrangements, resulting in Speaker A's happiness in utterance (7)."
+    }
+  },
+  "va_980_7": {
+    "affected_utterances": [
+      8
+    ],
+    "other": {
+      "8": "The target utterance evokes Speaker B's happiness in utterance (8). Speaker A's detailed plans, including a hotel reservation, dinner at an exclusive restaurant, and a city tour, demonstrate considerate hospitality. This attention and care make Speaker B feel appreciated and valued. Consequently, in utterance (8), Speaker B expresses happiness and gratitude, acknowledging Speaker A’s welcoming and thoughtful arrangements."
+    }
+  },
+  "tr_7727_7": {
+    "affected_utterances": [
+      8
+    ],
+    "other": {
+      "8": "The target utterance evokes Speaker B's happiness in utterance (8). Speaker A's gratitude for Speaker B's assistance elicits a positive emotional response. Being appreciated for helping someone can lead to feelings of happiness and satisfaction. Consequently, Speaker B's response, \"You're welcome,\" reflects their happiness and contentment in having been able to provide useful guidance to Speaker A."
+    }
+  },
+  "tr_7727_13": {
+    "affected_utterances": [
+      14
+    ],
+    "other": {
+      "14": "The target utterance evokes happiness in Speaker B in utterance (14). Speaker A expresses gratitude and happiness following Speaker B's helpful directions. This appreciation generates a positive emotional response from Speaker B, who feels happy and fulfilled by their successful assistance. In turn, Speaker B responds warmly, wishing Speaker A an enjoyable time, thereby reflecting their happiness and satisfaction from the interaction."
+    }
+  },
+  "va_184_9": {
+    "affected_utterances": [
+      9,
+      10,
+      12
+    ],
+    "other": {
+      "10#12": "Speaker A's compliment in utterance (9) positively impacts Speaker B's emotions, evoking happiness in utterance (10). The praise boosts Speaker B's self-esteem, making her feel good about her appearance and excited about the sweater, which she calls her favorite. This positive feedback contributes to her satisfaction, leading to her decision to purchase the sweater in utterance (12), where she expresses gratitude and happiness for Speaker A's assistance."
+    }
+  },
+  "va_184_12": {
+    "affected_utterances": [
+      12,
+      13
+    ],
+    "other": {
+      "13": "The target utterance evokes Speaker A's happiness in utterance (13), as Speaker B decides to purchase the sweater and expresses gratitude for Speaker A's help. This appreciation boosts Speaker A's happiness and satisfaction, aligning with their role of assisting customers. Speaker B's positive interaction and decision to buy the sweater contribute to a rewarding experience for Speaker A, enhancing their sense of achievement in providing good customer service."
+    }
+  },
+  "tr_7853_2": {
+    "affected_utterances": [
+      3
+    ],
+    "other": {
+      "3": "The target utterance evokes Speaker A's surprise in utterance (3). Speaker A is surprised by Speaker B's revelation that their phone is incompatible with the US 3G network. This unexpected information leads to Speaker A's reluctance to buy a new phone, as they were not anticipating this inconvenience. Speaker B's initial happiness does not lessen the surprising impact of the news on Speaker A, as the need to purchase a new phone was unforeseen."
+    }
+  },
+  "tr_7853_3": {
+    "affected_utterances": [
+      4
+    ],
+    "other": {
+      "4": "Speaker A's surprise and reluctance in the target utterance create an opportunity for Speaker B to offer a solution that benefits both parties. Speaker B's happiness in utterance (4) is evoked by the possibility of providing a free handset with a three-year plan, successfully meeting Speaker A's needs while achieving a sales goal. This potential success triggers a sense of satisfaction and happiness in Speaker B."
+    }
+  },
+  "tr_7853_4": {
+    "affected_utterances": [
+      4,
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's surprise in utterance (5). Initially concerned about replacing their phone due to compatibility issues, Speaker A is surprised by Speaker B's offer of a free handset with a three-year plan. The unexpected proposal exceeds Speaker A's expectations, leading to disbelief and suspicion, and they question the offer, wary of potential hidden conditions. Speaker B's happiness contrasts with Speaker A's cautious reaction, highlighting the unexpected nature of the proposal."
+    }
+  },
+  "va_371_5": {
+    "affected_utterances": [
+      5,
+      6,
+      7,
+      15
+    ],
+    "other": {
+      "6": "The target utterance evokes Speaker B's anger in utterance (6). Speaker A's accusation and demand for Speaker B to move to the end of the line provoke a defensive and hostile reaction. Feeling challenged and unwilling to lose their spot, Speaker B responds with anger, refusing to comply and verbally attacking Speaker A. This confrontation escalates Speaker B's emotions, leading to agitation and negativity, as Speaker A's assertive approach directly influences Speaker B's emotional state, resulting in an angry and defiant response."
+    },
+    "self": {
+      "7#15": "The target utterance triggers Speaker A's anger due to Speaker B cutting in line and refusing to move. This anger persists in (7) as Speaker A challenges Speaker B's entitlement, fueled by Speaker B's dismissive attitude. By (15), Speaker A's anger intensifies into sarcasm and mockery after securing the last ticket, relishing in having the last laugh at Speaker B's expense. The initial anger evolves into vindication and triumph, driven by Speaker B's continued unruly behavior."
+    }
+  },
+  "va_371_6": {
+    "affected_utterances": [
+      6,
+      7,
+      15
+    ],
+    "other": {
+      "7#15": "The target utterance provokes Speaker A's anger in utterance (7) due to Speaker B's dismissive and confrontational language, which exacerbates Speaker A's frustration. Speaker B's refusal to follow queue etiquette and disrespect towards Speaker A provoke an emotional reaction. This anger is further evident in utterance (15) as Speaker A reacts to Speaker B's aggressive attitude and lack of remorse, which escalates the confrontation."
+    }
+  },
+  "va_371_14": {
+    "affected_utterances": [
+      14,
+      15
+    ],
+    "other": {
+      "15": "The target utterance evokes Speaker A's anger in utterance (15). Speaker B's accusations and demand for the last ticket intensify Speaker A's anger. Despite Speaker B's earlier line-cutting, he feels entitled to the ticket, frustrating Speaker A. In response, Speaker A sarcastically calls him a \"gentleman\" and mocks him as a \"sucker,\" reveling in her success and intensifying the confrontation."
+    }
+  },
+  "va_829_1": {
+    "affected_utterances": [
+      1,
+      2
+    ],
+    "other": {
+      "2": "The target utterance evokes Speaker B's happiness in utterance (2). Speaker A's compliment about the new laptop makes Speaker B feel appreciated and pleased. By positively acknowledging the laptop's appearance, Speaker A conveys approval of Speaker B's choice, which evokes a sense of happiness in Speaker B. Consequently, Speaker B responds with gratitude and shares their current activity, reflecting their positive emotional state."
+    }
+  },
+  "va_201_3": {
+    "affected_utterances": [
+      3,
+      4
+    ],
+    "other": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker A's expression of sadness about Anne's unavailability evokes understanding in Speaker B. Instead of disappointment, Speaker B responds with gratitude and decides to call back later. Speaker A's polite offer to take a message and provide Anne's return time reassures Speaker B, who appreciates Speaker A's helpfulness and adapts to the situation, leading to their happiness."
+    }
+  },
+  "va_201_4": {
+    "affected_utterances": [
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's happiness in utterance (5). Initially, Speaker A might feel concerned about not connecting Speaker B with Anne. However, Speaker B's friendly and appreciative response, along with their willingness to call back later, reassures Speaker A. The politeness and understanding shown by Speaker B eliminate any potential discomfort, creating a positive atmosphere. Consequently, Speaker A feels relieved and content, reflected in their cheerful goodbye. The smooth and courteous interaction contributes to Speaker A's happiness."
+    }
+  },
+  "va_201_5": {
+    "affected_utterances": [
+      6
+    ],
+    "other": {
+      "6": "The target utterance evokes Speaker B's happiness in utterance (6). Speaker B responds with happiness because Speaker A's courteous closure creates a positive interaction. Speaker A's polite acknowledgment of Speaker B's decision and their warm goodbye provide resolution and satisfaction, likely leaving Speaker B feeling appreciated and content, thus evoking happiness in their response."
+    }
+  },
+  "tr_7961_8": {
+    "affected_utterances": [
+      8,
+      9
+    ],
+    "other": {
+      "9": "The target utterance evokes Speaker A's happiness in utterance (9). Speaker B's compliment on the house's appearance positively affects Speaker A's emotions by acknowledging their cleaning efforts and successful teamwork in preparing for the dinner. Feeling appreciated and validated for their hard work, Speaker A becomes happy and responds positively by asking Speaker B to set the table, reflecting their satisfaction with the progress made and the teamwork involved."
+    }
+  },
+  "va_977_6": {
+    "affected_utterances": [
+      7
+    ],
+    "other": {
+      "7": "The target utterance evokes Speaker A's surprise in utterance (7). Speaker B's mention of a parrot in their English book unexpectedly connects to the real-life parrot, Lulu, catching Speaker A off guard. Speaker A may not have anticipated parrots being featured in English literature or is surprised by Speaker B's recall of such a detail. Regardless, Speaker B's comment surprises Speaker A, leading to their expression of surprise in utterance (7)."
+    }
+  },
+  "tr_7980_3": {
+    "affected_utterances": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "other": {
+      "4#6": "The target utterance evokes Speaker B's surprise in utterances (4) and (6). Speaker A's delivery of bad news about the forensic tests triggers surprise and confusion in Speaker B. The unexpected lack of results and the destruction of evidence in a laboratory fire leave Speaker B shocked and uncertain. This unforeseen development disrupts Speaker B's expectations, leading to disbelief and uneasiness, as they seek clarification and grapple with the situation."
+    },
+    "self": {
+      "5#7": "The target utterance evokes Speaker A's sadness in subsequent utterances. Initially, in utterance (3), Speaker A expresses sadness about the lack of forensic results. This sadness deepens by utterance (5) as they inform Speaker B about the destruction of evidence. The distressing task of delivering compounded bad news amplifies Speaker A's sadness, which persists in utterance (7) as they face the harsh reality of moving forward without the evidence."
+    }
+  },
+  "tr_7980_5": {
+    "affected_utterances": [
+      5,
+      6,
+      7
+    ],
+    "other": {
+      "6": "The target utterance evokes Speaker B's surprise in utterance (6). Speaker A's revelation about the destruction of crucial evidence in a laboratory fire is unexpected and shocking for Speaker B. This news drastically alters the situation, leaving Speaker B in disbelief and unsure of how to proceed with the case. The severity and unexpected nature of the setback evoke a strong sense of surprise in Speaker B, reflecting their struggle to comprehend and respond to the new challenges."
+    },
+    "self": {
+      "7": "The target utterance evokes Speaker A's sadness, which persists in utterance (7). In utterance (5), Speaker A conveys the devastating news about the destruction of evidence, expressing sorrow and regret. This sadness continues in utterance (7) as Speaker A reiterates the hopelessness of the situation, acknowledging that nothing can be done to recover the lost evidence. Despite Speaker B's surprise and distress, Speaker A maintains a somber tone, emphasizing the need to accept reality and move forward, reinforcing their feelings of sadness and helplessness."
+    }
+  },
+  "tr_7751_1": {
+    "affected_utterances": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "other": {
+      "2#4": "Speaker A's joyful invitation to enjoy the beautiful day and play on the park rides evokes happiness in Speaker B. The suggestion of spending time outdoors under pleasant weather brings forth positive emotions for Speaker B, who responds with enthusiasm in utterance (2). By utterance (4), Speaker B is already in a happy mood, influenced by Speaker A's upbeat attitude and plans for fun activities, leading to their excitement about not having to compete for the same ride."
+    },
+    "self": {
+      "3": "The target utterance evokes Speaker A's happiness in utterance (3). By expressing joy about the beautiful day and suggesting a fun activity, Speaker A sets a joyful tone. Speaker B's positive response reinforces this mood. In utterance (3), Speaker A continues to express happiness by sharing their enjoyment of the swings, indicating that their initial happiness is maintained and possibly strengthened by the prospect of spending time at the park with a friend. The combination of good weather, a fun activity, and companionship contributes to Speaker A's sustained positive emotion."
+    }
+  },
+  "tr_7751_2": {
+    "affected_utterances": [
+      2,
+      3,
+      4
+    ],
+    "other": {
+      "3": "The target utterance evokes Speaker A's happiness in utterance (3). Speaker A feels happy in response to Speaker B's enthusiastic agreement and excitement about playing on the jungle gym, reinforcing Speaker A's initial happiness. This shared enthusiasm enhances Speaker A's joy, prompting them to express their fondness for playing on the swing. Their mutual anticipation for a fun day strengthens the positive emotions between both speakers."
+    },
+    "self": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker B's happiness is sustained in utterance (4) as they respond positively to the idea of going to the park and express enthusiasm for the jungle gym. This shared excitement and complementary preferences foster a happy mood, reassuring Speaker B that they won't have conflicts over rides, maintaining their positive emotional state throughout the dialogue."
+    }
+  },
+  "tr_7751_3": {
+    "affected_utterances": [
+      3,
+      4
+    ],
+    "other": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker B feels happy because Speaker A shares their enthusiasm for playing on different rides in the park. Speaker A's preference for the swing, different from Speaker B's love for the jungle gym, reassures Speaker B that they won't compete for the same ride. This mutual enjoyment and the prospect of a harmonious outing enhance Speaker B's positive emotions, reinforcing their happiness about the plan."
+    }
+  },
+  "va_664_6": {
+    "affected_utterances": [
+      6,
+      7
+    ],
+    "other": {
+      "7": "The target utterance evokes Speaker A's happiness in utterance (7). Speaker A feels happy in response to Speaker B's compliment about the salad. Speaker B's positive feedback and appreciation for the food make Speaker A feel satisfied and pleased. Sharing something that is well-received by others often brings joy, and Speaker B's enthusiastic remarks about the salad contribute to Speaker A's happiness."
+    }
+  },
+  "va_474_2": {
+    "affected_utterances": [
+      2,
+      3
+    ],
+    "other": {
+      "3": "The target utterance evokes happiness in Speaker A during utterance (3). Speaker B's enthusiastic greeting and delight upon hearing Todd's voice create a welcoming and encouraging atmosphere. This positive reception makes Speaker A feel appreciated, prompting him to express his own happiness about their enjoyable evening together. Speaker B's cheerful tone, combined with the shared memory of a good time, leads Speaker A to reciprocate the warm sentiment with happiness."
+    }
+  },
+  "va_474_3": {
+    "affected_utterances": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "other": {
+      "4#6": "The target utterance evokes Speaker B's happiness in utterances (4) and (6). Speaker A's expression of happiness about their previous evening together creates a warm atmosphere, prompting Speaker B to reciprocate with similar feelings in (4). This mutual recognition strengthens their bond. Additionally, Speaker A's positive tone and proposal for a future hiking trip elicit excitement from Speaker B in (6), who expresses eagerness by suggesting a picnic lunch, indicating enthusiasm for the upcoming outing."
+    },
+    "self": {
+      "5#7": "The target utterance evokes Speaker A's happiness in utterances (5) and (7). Speaker A's recollection of a delightful evening fosters a positive atmosphere, leading to their enthusiastic invitation for a hiking trip in (5). This happiness is further reinforced in (7) after Speaker B's excitement for the picnic, solidifying plans and boosting shared anticipation. The consistent expression of happiness indicates an intensified emotional state in Speaker A, driven by the desire for more shared experiences."
+    }
+  },
+  "va_474_4": {
+    "affected_utterances": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "other": {
+      "5#7": "The target utterance evokes Speaker A's happiness in utterances (5) and (7). Speaker B's enjoyment of their previous evening together positively influences Speaker A, encouraging them to propose another outing and feel happy about their relationship. This mutual appreciation leads Speaker A to suggest hiking, and later happily agree to Speaker B's idea of a picnic lunch. Their shared joy creates an atmosphere of happiness and anticipation for future interactions, strengthening their connection."
+    },
+    "self": {
+      "6": "The target utterance evokes Speaker B's happiness in utterance (6). Speaker B's happiness in utterance (4) is reinforced by Speaker A's positive recollection of their previous evening together and the invitation for a future hiking trip. This shared enjoyment and the prospect of another enjoyable experience strengthen Speaker B's sense of connection and excitement. In utterance (6), Speaker B's enthusiasm is evident as they eagerly accept the hiking invitation and offer to bring a picnic lunch, indicating their anticipation and desire to contribute to the upcoming activity. Overall, Speaker B's happiness is not only maintained but also heightened by the interaction."
+    }
+  },
+  "va_474_5": {
+    "affected_utterances": [
+      5,
+      6,
+      7
+    ],
+    "other": {
+      "6": "The target utterance evokes Speaker B's happiness in utterance (6). Speaker A’s invitation to go hiking builds on their enjoyable evening together, resonating positively with Speaker B. The mention of a shared activity fosters connection and excitement in Speaker B, evident in their enthusiastic response and suggestion of a picnic lunch. Speaker A's proposal evokes joy and anticipation in Speaker B, reflected in their happy and willing response to the plan."
+    },
+    "self": {
+      "7": "The target utterance evokes Speaker A's happiness in utterance (7). Speaker A's happiness when inviting Speaker B for a hiking trip is evident in utterance (5). Speaker B's enthusiastic acceptance and suggestion of bringing a picnic lunch further enhance the positive atmosphere. This mutual excitement leads to Speaker A's acknowledgment that a picnic would be a pleasant addition, demonstrating increased happiness and shared anticipation. The conversation about past enjoyment and future plans bolsters the emotional connection, reinforcing and slightly strengthening Speaker A's happiness in utterance (7)."
+    }
+  },
+  "va_474_6": {
+    "affected_utterances": [
+      6,
+      7
+    ],
+    "other": {
+      "7": "The target utterance evokes Speaker A's happiness in utterance (7). Speaker B's enthusiastic agreement to go hiking and offering to bring a picnic lunch contribute to Speaker A's happiness. Speaker B's eagerness and added suggestion enhance the positive interaction, reflecting mutual interest in spending time together. This shared excitement and future plans amplify Speaker A's joy, evident in their positive response to the picnic idea. Overall, Speaker B's enthusiasm reinforces and enhances Speaker A's feelings of happiness and anticipation."
+    }
+  },
+  "va_504_3": {
+    "affected_utterances": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "other": {
+      "4#6": "The target utterance evokes Speaker B's happiness in utterances (4) and (6). Speaker A's offer to arrange a taxi alleviates Speaker B's concern about missing the last bus, leading to relief and gratitude. This act of kindness results in Speaker B expressing happiness and appreciation in utterance (4) and thanking Speaker A again in utterance (6), reflecting the positive emotional impact of Speaker A's supportive gesture."
+    },
+    "self": {
+      "5": "The target utterance evokes Speaker A's happiness in utterance (5). Speaker A's happiness in utterance (3) arises from their willingness to assist Speaker B by arranging a taxi. This positive emotion is reinforced by Speaker B's gratitude in the subsequent exchange. Consequently, Speaker A's sense of satisfaction and happiness is maintained in utterance (5), as they acknowledge their role in helping and downplay the effort by saying it's their duty. The interaction highlights Speaker A's continued positive mood, driven by the successful resolution of Speaker B's concern and the appreciation received."
+    }
+  },
+  "va_504_4": {
+    "affected_utterances": [
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's happiness in utterance (5). Speaker A experiences a sense of accomplishment and satisfaction from assisting Speaker B by offering to call a taxi. Speaker B's sincere gratitude reinforces Speaker A's positive emotions, making them feel fulfilled and happy for being helpful. Consequently, Speaker A responds warmly and modestly, indicating their happiness in being able to assist."
+    }
+  },
+  "va_347_3": {
+    "affected_utterances": [
+      3,
+      4
+    ],
+    "other": {
+      "4": "The target utterance evokes Speaker B's sadness in utterance (4). Speaker B feels sadness in response to Speaker A's anger, which stems from worry due to the lack of communication and late-night absence. This evokes guilt and remorse in Speaker B, leading them to apologize. Speaker B feels sorry for causing worry and distress to their mother, as reflected in their sad apology."
+    }
+  },
+  "va_86_1": {
+    "affected_utterances": [
+      1,
+      2,
+      4
+    ],
+    "other": {
+      "2#4": "The target utterance evokes Speaker B's anger in utterances (2) and (4). Speaker A's firm refusal to get a pet frustrates Speaker B, as their desire is dismissed. This repeated denial fuels Speaker B's anger, leading them to insist on their ability to care for a pet. Speaker B's responses reflect their displeasure and frustration at not having their wishes considered."
+    }
+  },
+  "va_726_1": {
+    "affected_utterances": [
+      1,
+      2
+    ],
+    "other": {
+      "2": "The target utterance evokes Speaker B's happiness in utterance (2). Speaker A's gratitude and excitement for the baby shower create a joyful and celebratory atmosphere. Speaker A's appreciation for having a baby shower organized for them positively affects Speaker B, likely the organizer. This acknowledgment and enthusiasm from Speaker A make Speaker B feel happy and fulfilled, as their efforts are appreciated and successful. Consequently, Speaker B eagerly suggests starting to open presents, reflecting their shared happiness and enjoyment of the event."
+    }
+  },
+  "va_922_6": {
+    "affected_utterances": [
+      6,
+      7
+    ],
+    "other": {
+      "7": "The target utterance evokes Speaker A's anger in utterance (7). Speaker B's surprise response highlights the extensive list of makeup items needed, contrasting with Speaker A's expectation of a quick stop. Speaker A reacts with anger upon realizing the cost and complexity involved, feeling overwhelmed and frustrated by the unexpected expenditure. Speaker B's detailed explanation makes Speaker A perceive the shopping as unnecessary and overly expensive, thus fueling their anger toward the situation."
+    }
+  },
+  "va_922_7": {
+    "affected_utterances": [
+      7,
+      8
+    ],
+    "other": {
+      "8": "The target utterance evokes Speaker B's anger in utterance (8). Speaker A's critical remarks about the cost of makeup products trigger defensiveness and frustration in Speaker B. In response, Speaker B highlights the expenses related to Speaker A's personal care items, mirroring Speaker A's approach. This exchange fuels Speaker B's irritation, as they feel compelled to defend their choices and confront Speaker A's criticisms."
+    }
+  },
+  "va_922_8": {
+    "affected_utterances": [
+      8,
+      9
+    ],
+    "other": {
+      "9": "The target utterance evokes Speaker A's anger in utterance (9). Speaker B's angry retort about Speaker A's spending habits deflects criticism and shifts focus back onto Speaker A, provoking frustration. This leads to a grudging acceptance, evident in Speaker A's harsh language when conceding to Speaker B's purchase. The exchange reflects a cycle of anger, where Speaker B's defensive anger directly impacts Speaker A's emotional state, escalating tension."
+    }
+  },
+  "va_315_4": {
+    "affected_utterances": [
+      5,
+      7
+    ],
+    "other": {
+      "5#7": "The target utterance evokes Speaker A's happiness in utterances (5) and (7). Speaker B's loving response reciprocates the affection expressed by Speaker A, positively impacting Speaker A's emotions. This acknowledgment and expression of love strengthen their bond, making Speaker A feel cherished and appreciated. Consequently, Speaker A expresses gratitude for Speaker B's support and happiness in having met one another, highlighting the joy and contentment in their relationship."
+    }
+  },
+  "va_315_5": {
+    "affected_utterances": [
+      5,
+      6,
+      7
+    ],
+    "other": {
+      "6": "The target utterance evokes Speaker B's happiness in utterance (6). Speaker A's gratitude and appreciation make Speaker B feel valued and cherished. By acknowledging Speaker B's patience and support, Speaker A enhances their sense of happiness and fulfillment. This heartfelt recognition fosters a deep sense of love and happiness in Speaker B, prompting them to respond with affection and a willingness to continue supporting Speaker A, highlighting the joy and positive impact Speaker A has brought into their life."
+    },
+    "self": {
+      "7": "The target utterance (5) evokes Speaker A's happiness, which extends into utterance (7) where they express joy about their relationship. Speaker B's appreciative response reinforces Speaker A's feelings of gratitude and affection. This exchange bolsters Speaker A's positive emotions, and their happiness is solidified as they acknowledge the significance of their relationship and joy in meeting each other. The mutual appreciation enhances Speaker A's happiness throughout the conversation."
+    }
+  },
+  "va_315_6": {
+    "affected_utterances": [
+      6,
+      7
+    ],
+    "other": {
+      "7": "The target utterance evokes Speaker A's happiness in utterance (7). Speaker B's expression of deep love and appreciation highlights their happiness and contentment in the relationship, reinforcing Speaker A's feelings of happiness and gratitude. Speaker A’s response, expressing joy about having met Speaker B, reflects how Speaker B's loving words make them feel valued and cherished, leading to a shared sense of joy and fulfillment in their relationship."
+    }
+  },
+  "va_491_1": {
+    "affected_utterances": [
+      1,
+      2,
+      5
+    ],
+    "other": {
+      "2": "The target utterance evokes Speaker B's happiness in utterance (2). Speaker B feels happy in response to Speaker A's compliment about their appearance. This positive remark validates Speaker B's choice of a new outfit, boosting their self-esteem and sense of accomplishment. The acknowledgment of their efforts and appearance evokes happiness in Speaker B, as they appreciate the recognition and approval from Speaker A."
+    },
+    "self": {
+      "5": "The target utterance evokes Speaker A's happiness in utterance (5). Speaker A's initial compliment sets a positive tone, which is sustained in utterance (5) by expressing love for the outfit. This positivity creates a feedback loop of positive emotions between Speaker A and Speaker B. Speaker A’s happiness remains strong from utterance (1) to utterance (5), as they continue to express appreciation for Speaker B’s appearance, reinforced by Speaker B's positive reception."
+    }
+  },
+  "va_491_5": {
+    "affected_utterances": [
+      5,
+      6
+    ],
+    "other": {
+      "6": "The target utterance causes Speaker B to feel happiness in utterance (6). Speaker A's compliment on Speaker B's outfit makes B feel appreciated and boosts their confidence, leading to a positive emotional response. Speaker B reciprocates the compliment, indicating they are happy and comfortable in this interaction. This exchange fosters a friendly atmosphere, enhancing happiness and well-being for both, as Speaker B feels valued and enjoys a mutually appreciative conversation."
+    }
+  },
+  "va_491_6": {
+    "affected_utterances": [
+      6,
+      7
+    ],
+    "other": {
+      "7": "The target utterance evokes Speaker A's happiness in utterance (7). Speaker A feels happy and appreciated by Speaker B's compliment on their appearance. This recognition positively influences Speaker A's mood, leading them to express gratitude. Feeling acknowledged boosts Speaker A's self-esteem, making them feel good about the new shoes they recently purchased. Consequently, Speaker A responds with happiness and appreciation, reflected in their enthusiastic mention of the shoes."
+    }
+  },
+  "va_330_3": {
+    "affected_utterances": [
+      3,
+      4,
+      6,
+      8
+    ],
+    "other": {
+      "4#6#8": "The target utterance in (3) sparks Speaker B's happiness in subsequent utterances (4), (6), and (8). Speaker A's enthusiastic description of the new Japanese cell phone's features, like the built-in video camera and E-mail mode, intrigues Speaker B. This spurs Speaker B's excitement and curiosity, leading to happy and interested responses throughout the conversation as they eagerly inquire about more features. Speaker A's positive demeanor and the phone's impressive capabilities elicit shared enthusiasm and surprise, contributing to Speaker B's happiness."
+    }
+  },
+  "va_439_3": {
+    "affected_utterances": [
+      3,
+      4,
+      6
+    ],
+    "other": {
+      "4#6": "The target utterance evokes Speaker B's sadness in both utterances (4) and (6). Speaker A's surprise at needing their laundry before leaving for Japan causes Speaker B to feel apologetic and regretful, as they are unable to meet the urgent request. This sense of responsibility and inability to assist a customer facing urgent travel plans leads to Speaker B's expressions of sadness and concern."
+    }
+  },
+  "va_926_1": {
+    "affected_utterances": [
+      1,
+      2
+    ],
+    "other": {
+      "2": "The target utterance evokes Speaker B's sadness in utterance (2). Speaker A's angry remark about the slow driving leads Speaker B to feel sad and apologetic. Speaker B responds by apologizing and explaining the technical issue with their taxi, showing regret and concern over not meeting Speaker A's expectations. This reflects Speaker B's sadness and disappointment in themselves, as well as their sensitivity to Speaker A's frustration."
+    }
+  },
+  "va_472_1": {
+    "affected_utterances": [
+      1,
+      2,
+      3
+    ],
+    "other": {
+      "2": "The target utterance evokes happiness in Speaker B in utterance (2). Speaker B's response reveals gratitude towards Speaker A for the congratulations. Speaker A's happiness and recognition affirm Speaker B's surprise at winning and validate their achievement among strong competition. This acknowledgment enhances Speaker B's sense of accomplishment and happiness, contributing to their positive feelings about their success."
+    },
+    "self": {
+      "3": "The target utterance evokes Speaker A's happiness in utterance (3). Speaker A's initial happiness in congratulating Speaker B for their award is sustained and even enhanced in utterance (3). By affirming Speaker B's exceptional work and deserved recognition, Speaker A's supportive and celebratory attitude not only underscores their initial happiness but also amplifies it, fostering appreciation and shared joy between them."
+    }
+  },
+  "va_472_3": {
+    "affected_utterances": [
+      4
+    ],
+    "other": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker B feels happiness and gratitude in response to Speaker A's praise for their exceptional work and deserved award. Speaker A's acknowledgment and validation enhance the meaningfulness and reward of the achievement. Speaker B reciprocates with a compliment, creating a mutually encouraging and positive interaction. This supportive exchange boosts Speaker B's joy and satisfaction, making them feel happy due to the recognition and encouragement from Speaker A."
+    }
+  },
+  "va_835_4": {
+    "affected_utterances": [
+      5,
+      7
+    ],
+    "other": {
+      "5#7": "The target utterance evokes Speaker A's happiness in utterances (5) and (7). Speaker B's agreement to try the recommended dry red wine gives Speaker A a sense of validation and appreciation, evoking happiness. This willingness indicates trust and openness from Speaker B, making Speaker A feel valued. Speaker A's enjoyment in serving Speaker B is reflected in their response, \"I'm always at your service,\" highlighting their satisfaction in providing something enjoyable."
+    }
+  },
+  "va_835_5": {
+    "affected_utterances": [
+      6
+    ],
+    "other": {
+      "6": "Speaker A's utterance \"Here it is\" evokes happiness in Speaker B in utterance (6). Speaker B feels happy because they are receiving the wine they requested. The warm and friendly interaction, coupled with Speaker A's cheerful delivery, enhances Speaker B's experience, meeting their desire to try the wine while fostering a positive social exchange. This moment reinforces Speaker B's happiness and gratitude in the context of pleasant interaction."
+    }
+  },
+  "va_710_8": {
+    "affected_utterances": [
+      9
+    ],
+    "other": {
+      "9": "The target utterance evokes Speaker A's happiness in utterance (9). Speaker A feels relieved and happy after Speaker B agrees to handle the dry cleaning and ironing tasks promptly. Speaker A was anxious about the stained dress and suit, fearing his wife's reaction. Speaker B's willingness to assist and ensure the tasks are completed quickly alleviates Speaker A's stress, shifting his emotions from fear to happiness. This resolution brings relief, leading Speaker A to express gratitude and request discretion about the situation."
+    }
+  },
+  "va_882_7": {
+    "affected_utterances": [
+      7,
+      8,
+      12
+    ],
+    "other": {
+      "8#12": "The target utterance elicits Speaker B's happiness in both utterances (8) and (12). Speaker A's satisfaction and decision to purchase the Barbie doll create a successful interaction, evoking joy in Speaker B. This happiness is shown in Speaker B's response \"Very good,\" indicating pleasure with the transaction. Additionally, the smooth and successful sale, marked by Speaker A’s enthusiastic acceptance, continues to positively influence Speaker B, who expresses happiness when handing over the change and receipt, reflecting contentment with the outcome."
+    }
+  },
+  "tr_7847_1": {
+    "affected_utterances": [
+      1,
+      2
+    ],
+    "other": {
+      "2": "The target utterance evokes Speaker B's happiness in utterance (2). Speaker A's announcement of winning both bids brings joy and satisfaction to Speaker B. Speaker B's response, \"Good for you,\" reflects their happiness and support for Speaker A's achievement. The positive news shared by Speaker A evokes happiness in Speaker B, as they are pleased with Speaker A's success. This emotional exchange highlights the supportive and celebratory nature of their interaction, with Speaker B's happiness being directly influenced by Speaker A's accomplishment."
+    }
+  },
+  "va_727_1": {
+    "affected_utterances": [
+      1,
+      2,
+      3
+    ],
+    "other": {
+      "2": "The target utterance evokes Speaker B's happiness in utterance (2). Speaker A's enthusiastic praise for the experience resonates with Speaker B, who also finds skiing enjoyable and cool. This shared appreciation fosters camaraderie and mutual enjoyment. Speaker B's response reflects happiness, as they are pleased to share this positive experience with Speaker A, playfully suggesting that staying with them will make Speaker A cool too."
+    },
+    "self": {
+      "3": "Speaker A's target utterance expresses happiness and amazement at the current experience, creating a joyful tone. This enthusiasm influences utterance (3), where Speaker A notices something interesting and eagerly suggests exploring it. Their happiness is sustained, fueled by excitement about skiing and interest in new events. Thus, the initial excitement initiates a continuing positive mood, motivating their desire to explore further."
+    }
+  },
+  "va_101_5": {
+    "affected_utterances": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "other": {
+      "6#8": "The target utterance evokes Speaker B's surprise in utterance (6) as they didn't expect Speaker A's enthusiastic praise of the dish. Speaker A's happiness upon tasting the food was unexpected, suggesting Speaker B lacked confidence in its success. In utterance (8), Speaker B's happiness is evident from the compliment, prompting a playful suggestion about doing dishes, reflecting the positive impact of Speaker A's praise."
+    },
+    "self": {
+      "7": "The target utterance evokes Speaker A's happiness in utterance (7). Speaker A's initial praise of the dish's deliciousness leads to Speaker B's surprise, prompting further affirmation from Speaker A. This reinforcement of positive feelings results in Speaker A expressing gratitude, which enhances their happiness. The compliments create a warm atmosphere, amplifying Speaker A's joy and maintaining a positive emotional dynamic throughout the interaction."
+    }
+  },
+  "va_101_7": {
+    "affected_utterances": [
+      7,
+      8
+    ],
+    "other": {
+      "8": "The target utterance evokes Speaker B's happiness in utterance (8). Speaker A's enthusiastic praise for the meal makes Speaker B feel happy and appreciated. Compliments on cooking often evoke positive emotions, validating the effort and skill involved. Speaker B's happiness is evident in their playful suggestion to help with the dishes, indicating a light-hearted and cheerful mood. Speaker A's gratitude and enjoyment of the meal contribute to Speaker B's sense of satisfaction and joy."
+    }
+  },
+  "va_544_2": {
+    "affected_utterances": [
+      2,
+      3,
+      4
+    ],
+    "other": {
+      "3": "The target utterance evokes Speaker A's happiness in utterance (3). Speaker B's praise for the meal brings happiness to Speaker A, as it positively reflects on his wife's cooking abilities, likely bringing pride and joy to both. Speaker A appreciates the compliment, feeling valued as it indicates the guest's enjoyment. This affirmation and recognition naturally evoke happiness in Speaker A, who responds with gratitude."
+    },
+    "self": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker B's happiness remains consistent from utterance (2) to utterance (4). Initially, Speaker B expresses joy and satisfaction after tasting the delicious food prepared by Speaker A's wife. This positive experience leads Speaker B to acknowledge Speaker A's good fortune in having a talented wife who can cook so well. The enjoyment of the meal and the appreciation of Speaker A's wife's cooking skills sustain Speaker B's happy mood throughout the conversation."
+    }
+  },
+  "va_544_3": {
+    "affected_utterances": [
+      3,
+      4
+    ],
+    "other": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker A's gratitude and pride in their wife's cooking skills create a positive atmosphere. Speaker B feels happy for Speaker A, recognizing the joy of having a partner who enjoys cooking and can prepare delightful meals. This appreciation and shared enjoyment evoke happiness in Speaker B, leading them to express that Speaker A is lucky."
+    }
+  },
+  "va_848_1": {
+    "affected_utterances": [
+      1,
+      2
+    ],
+    "other": {
+      "2": "The target utterance evokes Speaker B's happiness in utterance (2). Speaker B feels happy in response to Speaker A's expression of gratitude for purchasing the mattress. Receiving thanks often brings a sense of appreciation and satisfaction, positively affecting Speaker B's emotions. Consequently, Speaker B reciprocates the happiness by expressing their own gratitude in return."
+    }
+  },
+  "va_345_1": {
+    "affected_utterances": [
+      1,
+      3
+    ],
+    "self": {
+      "3": "The target utterance evokes Speaker A's anger, which persists into utterance (3). Initially, Speaker A expresses frustration and disbelief about the \"stupid guy.\" In utterance (3), this anger remains as Speaker A describes the person's actions as \"mindless\" and suggests these actions are driving them crazy. Despite Speaker B's calming attempts, Speaker A's anger does not diminish, indicating the person's behavior continues to evoke strong negative emotions in Speaker A."
+    }
+  },
+  "va_184_5": {
+    "affected_utterances": [
+      5,
+      7,
+      9
+    ],
+    "self": {
+      "7#9": "The target utterance evokes Speaker A's happiness in utterances (7) and (9). By suggesting a sweater they think looks great, Speaker A's happiness is bolstered when Speaker B responds positively, indicating a potential successful purchase. This sustains Speaker A's cheerful mood in (7). Additionally, Speaker B's appreciation validates Speaker A's recommendation, further enhancing their happiness, which is reflected in the compliment given in (9)."
+    }
+  },
+  "va_184_10": {
+    "affected_utterances": [
+      10,
+      12
+    ],
+    "self": {
+      "12": "The target utterance reflects Speaker B's happiness in utterance (12). Speaker B's happiness grows from this point, as she is delighted the sweater is her favorite color. This joy is reinforced by the successful fitting and Speaker A's compliment. The affordable price further boosts her mood, creating a satisfying shopping experience. Her choice to purchase the sweater and express gratitude to Speaker A underlines her elevated happiness."
+    }
+  },
+  "va_977_4": {
+    "affected_utterances": [
+      4,
+      6,
+      10
+    ],
+    "self": {
+      "6#10": "The target utterance elicits Speaker B's happiness, which persists in utterances (6) and (10). This initial joy from encountering the cute parrot in utterance (4) leads Speaker B to share a personal connection in utterance (6), enhancing their happiness. In utterance (10), Speaker B's positive emotion further intensifies during a playful interaction with the parrot, as they teach it to say \"Hello.\" The successful mimicry delights Speaker B, showcasing an increased appreciation for the bird, which demonstrates how the happiness from utterance (4) influences their subsequent joy."
+    }
+  },
+  "tr_7980_4": {
+    "affected_utterances": [
+      4,
+      6
+    ],
+    "self": {
+      "6": "The target utterance evokes Speaker B's surprise, which is evident in utterance (6). Speaker A's revelation of bad news about the forensic case in utterance (4) deeply surprises Speaker B. This surprise intensifies in utterance (6) as Speaker B struggles to comprehend the situation, feeling overwhelmed by the unexpected destruction of key evidence. This shock leads to concerns about how to proceed with the case, indicating that Speaker B's surprise not only persists but grows stronger due to the unforeseen and troubling circumstances."
+    }
+  },
+  "va_32_3": {
+    "affected_utterances": [
+      3,
+      5,
+      7
+    ],
+    "self": {
+      "5#7": "The target utterance in (3) reveals Speaker A's anger about the delay, which intensifies in utterance (5) as they express impatience and dissatisfaction, showing no tolerance for excuses. This anger persists into utterance (7), where Speaker A's frustration remains unchanged despite Speaker B's explanation. Their insistence on immediate completion suggests a belief that Speaker B is not prioritizing the task, reinforcing their initial anger and driving the urgency expressed."
+    }
+  },
+  "va_32_5": {
+    "affected_utterances": [
+      5,
+      7
+    ],
+    "self": {
+      "7": "The target utterance reflects Speaker A's anger, which persists and intensifies in utterance (7). Initially, Speaker A expresses frustration over the delay and a lack of excuses, emphasizing urgency. This frustration grows as Speaker A demands immediate action, indicating that their anger has strengthened due to perceived negligence or lack of prioritization by Speaker B."
+    }
+  },
+  "va_664_4": {
+    "affected_utterances": [
+      4,
+      6
+    ],
+    "self": {
+      "6": "The target utterance evokes Speaker B's happiness in utterance (6). Speaker B's delight in the barbecue, expressed through appreciation and curiosity about its preparation, sets a positive tone. This happiness carries over to the salad, which Speaker B also finds appealing. The enjoyment of both dishes shared by Speaker A contributes to Speaker B's sustained happiness, indicating that their contentment with the food remains consistent and possibly even reinforced."
+    }
+  },
+  "tr_7889_6": {
+    "affected_utterances": [
+      6,
+      10,
+      12
+    ],
+    "self": {
+      "10#12": "The target utterance evokes Speaker B's happiness in utterance (10) and (12). Speaker B's happiness in utterance (6) arises from finding the desired scarf, and this positive emotion is sustained through the interaction. The offer of a 10% discount enhances their satisfaction, leading to a request for wrapping and a thankful conclusion. The attentive service and discount contribute to Speaker B's continued happiness, reflecting their overall satisfaction with the transaction."
+    }
+  },
+  "va_347_1": {
+    "affected_utterances": [
+      1,
+      3
+    ],
+    "self": {
+      "3": "The target utterance reveals Speaker A's anger, which is rooted in fear and worry due to Speaker B staying out all night without notice. This anger influences Speaker A's subsequent utterance (3), where they continue to express frustration over the lack of communication. The emotional intensity remains unchanged as Speaker A emphasizes the importance of receiving a call to alleviate their concerns. Speaker A's initial anger persists throughout the conversation, highlighting their displeasure with Speaker B's actions and the need for better communication in the future."
+    }
+  },
+  "va_330_1": {
+    "affected_utterances": [
+      1,
+      3
+    ],
+    "self": {
+      "3": "The target utterance evokes Speaker A's happiness in utterance (3). Speaker A's initial excitement about purchasing a new Japanese cell phone is evident in utterance (1). This enthusiasm carries into utterance (3) as Speaker A eagerly describes the phone's features, such as the built-in video camera and the ability to send digital pictures. The detailed explanation of the phone's capabilities suggests that Speaker A's happiness remains strong and possibly intensifies as they share more about the phone's impressive extras, sustaining their positive mood throughout the conversation."
+    }
+  },
+  "tr_7823_1": {
+    "affected_utterances": [
+      1,
+      3
+    ],
+    "self": {
+      "3": "The target utterance evokes Speaker A's sadness in utterance (3). Speaker A's initial expression of worry and fear about being ill sets a tone of sadness. In utterance (3), Speaker A elaborates on their symptoms, such as constant fatigue, difficulty in working, and lack of appetite, reinforcing their emotional state. The detailed description of these symptoms indicates that Speaker A's sadness has not only persisted but possibly intensified, as they are deeply concerned about their health. The initial worry in utterance (1) is amplified in utterance (3) through the articulation of specific distressing symptoms."
+    }
+  },
+  "va_607_6": {
+    "affected_utterances": [
+      6,
+      8
+    ],
+    "self": {
+      "8": "The target utterance (6) evokes Speaker B's sadness, which persists into utterance (8). In utterance (6), Speaker B describes a series of unfortunate events, including lost luggage, delays, and exhaustion, which contribute to their feelings of sadness and frustration. This emotional state continues in utterance (8), where Speaker B expresses ongoing distress by mentioning the unresolved issue of waiting for the airline's call. The accumulation of negative experiences in utterance (6) sustains Speaker B's sadness throughout the conversation."
+    }
+  },
+  "va_428_12": {
+    "affected_utterances": [
+      12,
+      14
+    ],
+    "self": {
+      "14": "The target utterance evokes Speaker B's happiness, which is evident in utterance (14). Speaker B's initial expression of happiness and admiration for the room's comfort and view sets a positive tone. This appreciation continues as Speaker B enthusiastically responds to the room's features and expresses a desire to move in promptly. The positive evaluation of the room and its surroundings strengthens Speaker B's happiness, leading to a keen interest in making the room their new home."
+    }
+  },
+  "va_227_2": {
+    "affected_utterances": [
+      2,
+      4
+    ],
+    "self": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker B's anticipation of dining at the restaurant leads to a positive emotional state, which is sustained when they respond enthusiastically to Speaker A's question about appetizers. Speaker A's friendly introduction and attentiveness to Speaker B's dining preferences help maintain this upbeat mood. Consequently, the initial expression of happiness upon trying the restaurant effectively carries over, reinforcing their positive demeanor in utterance (4) when discussing appetizers."
+    }
+  },
+  "va_76_1": {
+    "affected_utterances": [
+      1,
+      3
+    ],
+    "self": {
+      "3": "The target utterance reveals Speaker A's anger and frustration about being stuck in the ditch, which persists in utterance (3). This ongoing anger is fueled by the worsening situation, including continuous snowfall and the absence of other cars. Speaker B's neutral response, expressing concern, fails to alleviate Speaker A's frustration, resulting in a sustained emotional state of anger throughout the conversation."
+    }
+  },
+  "va_856_3": {
+    "affected_utterances": [
+      3,
+      5
+    ],
+    "self": {
+      "5": "The target utterance heightens Speaker A's surprise in utterance (5). Initially, Speaker A is shocked and confused by the athlete's disqualification, given the athlete's talent. Speaker B's mention of drug use intensifies Speaker A's disbelief. This contradiction between expectation and reality deepens Speaker A's surprise, as they struggle to reconcile the athlete's wrongdoing with their admiration for his abilities. Consequently, Speaker A's surprise becomes more pronounced in the subsequent exchange."
+    }
+  },
+  "va_212_1": {
+    "affected_utterances": [
+      1,
+      3
+    ],
+    "self": {
+      "3": "The target utterance evokes Speaker A's sadness in utterance (3). Speaker A's initial expression of sadness in utterance (1) arises from feeling overwhelmed and inadequate at their job. This emotion persists and intensifies in utterance (3), as Speaker A acknowledges their exhaustion and desire for a change of environment. The repeated emphasis on being \"tired\" and having \"run out of steam\" underscores their deepening dissatisfaction and weariness, showing how the sadness expressed in utterance (1) continues and strengthens in utterance (3)."
+    }
+  },
+  "va_980_4": {
+    "affected_utterances": [
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's happiness in utterance (5). Speaker B's comment about feeling rested influences Speaker A's mood positively. Knowing Speaker B is not too tired makes Speaker A more enthusiastic about proposing plans to show them around the city. This positive response reassures Speaker A that their offer will be well-received, bringing joy and eagerness to act as a host and possibly form a closer connection through exploring Seattle together."
+    }
+  },
+  "va_345_8": {
+    "affected_utterances": [
+      9
+    ],
+    "other": {
+      "9": "The target utterance evokes Speaker A's disgust in utterance (9). Speaker B's suggestion to treat colleagues as friends clashes with Speaker A's concerns about maintaining respect and control at work. Already frustrated by previous issues, Speaker A feels that Speaker B's advice trivializes their concerns. This ineffective advice exacerbates Speaker A's annoyance, leading to a reaction of disgust in utterance (9)."
+    }
+  },
+  "tr_7727_6": {
+    "affected_utterances": [
+      7
+    ],
+    "other": {
+      "7": "The target utterance evokes Speaker A's happiness in utterance (7). Speaker A feels happy and thankful due to Speaker B's detailed guidance on reaching the Great Wall. Speaker B's clear instructions alleviate Speaker A's confusion or concern about being lost, providing reassurance and confidence in correcting their route. This assistance prompts Speaker A to express happiness and gratitude."
+    }
+  },
+  "tr_7727_12": {
+    "affected_utterances": [
+      13
+    ],
+    "other": {
+      "13": "The target utterance evokes Speaker A's happiness in utterance (13). Speaker B reassures Speaker A that the Great Wall doesn't close until 5 o'clock and there is still plenty of time, alleviating any concerns about arriving on time. This reassurance provides relief and satisfaction, prompting Speaker A to express happiness and gratitude. Speaker B's calming information directly influences Speaker A's positive emotional reaction."
+    }
+  },
+  "va_184_6": {
+    "affected_utterances": [
+      7,
+      9
+    ],
+    "other": {
+      "7#9": "The target utterance evokes Speaker A's happiness in utterances (7) and (9). Speaker A feels happy because Speaker B shows interest in trying on the suggested sweater and likes the color, indicating a potential sale and positive interaction. Speaker B's trust in Speaker A's taste and request for their opinion further validate Speaker A's fashion sense, enhancing their mood and leading to a complimentary response about how Speaker B looks in the sweater."
+    }
+  },
+  "va_184_8": {
+    "affected_utterances": [
+      9
+    ],
+    "other": {
+      "9": "The target utterance evokes Speaker A's happiness in utterance (9). Speaker B expresses satisfaction with the sweater's fit and seeks Speaker A's opinion, indicating trust and appreciation. This recognition makes Speaker A feel valued and validated in their suggestion, leading to a positive emotional response. Consequently, Speaker A responds with happiness, complimenting Speaker B by saying they look pretty in red, reflecting their positive emotional state."
+    }
+  },
+  "va_371_13": {
+    "affected_utterances": [
+      14,
+      15
+    ],
+    "other": {
+      "14": "The target utterance evokes Speaker B's anger in utterance (14). Speaker A's comment about buying the last ticket, combined with her sarcastic remark about Speaker B's \"gentleman\" act, triggers his anger. This frustration arises from realizing that his attempt to cut in line backfired. Speaker A's words underscore the irony of the situation, highlighting the consequences of his actions, which intensifies Speaker B's sense of injustice and fuels his anger."
+    },
+    "self": {
+      "15": "The target utterance evokes Speaker A's anger in utterance (15). In utterance (13), Speaker A neutrally asserts their purchase of the last ticket, sarcastically reminding Speaker B of his earlier behavior. This highlights Speaker B's self-serving actions and mocks his 'gentleman' claim. By utterance (15), Speaker A's emotions shift to anger as they ridicule Speaker B for missing out due to his arrogance, taking satisfaction in his loss and showing disdain for his inconsiderate behavior."
+    }
+  },
+  "va_838_2": {
+    "affected_utterances": [
+      3
+    ],
+    "other": {
+      "3": "The target utterance evokes surprise in Speaker A in utterance (3). Speaker B's statement about running a red light catches Speaker A off guard, as they were unaware of the traffic violation. This unexpected revelation leads to Speaker A's surprise, as indicated by their response, \"I did?\" Speaker B's words directly cause this emotion by confronting Speaker A with an unforeseen situation."
+    }
+  },
+  "va_838_10": {
+    "affected_utterances": [
+      11
+    ],
+    "other": {
+      "11": "The target utterance evokes Speaker A's sadness in utterance (11). Speaker A experiences sadness following Speaker B's decision to issue a ticket, which symbolizes a financial penalty and highlights the consequences of their actions. This response reveals Speaker A's regret and frustration over unintentionally running a red light. By apologizing, Speaker A expresses remorse and acknowledges the mistake, emphasizing their sadness regarding the situation."
+    }
+  },
+  "tr_7729_7": {
+    "affected_utterances": [
+      8
+    ],
+    "other": {
+      "8": "The target utterance evokes Speaker B's happiness in utterance (8). Speaker A's expressed preference for fried fish encourages a positive interaction around sharing food. Speaker A's excitement about the dish aligns with Speaker B’s positive view on sharing meals. This shared enthusiasm enhances the dining experience, creating a sense of connection and camaraderie. Consequently, Speaker B's suggestion to share reflects their anticipation of a pleasant meal together, elevating their emotional state to happiness."
+    }
+  },
+  "tr_7729_12": {
+    "affected_utterances": [
+      13
+    ],
+    "other": {
+      "13": "The target utterance evokes Speaker A's happiness in utterance (13). Speaker B's sharing of their food preference and offering beef fosters a sense of camaraderie, enhancing the dining experience. This mutual understanding and interaction contribute to Speaker A's enjoyment, highlighting the joy of shared experiences and good food. Speaker B's willingness to share and express personal tastes adds to Speaker A's happiness, emphasizing the positivity of the moment."
+    }
+  },
+  "va_829_4": {
+    "affected_utterances": [
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's happiness in utterance (5). Speaker B informs Speaker A about the cafe's wireless internet connection, allowing free internet access with a coffee purchase. This revelation is surprising and beneficial to Speaker A, presenting an unexpected opportunity and convenience. Consequently, Speaker A responds with happiness, expressing interest in accessing the internet in various locations. Speaker B's information positively impacts Speaker A by offering a new solution that aligns with their interests and needs."
+    }
+  },
+  "va_32_2": {
+    "affected_utterances": [
+      3,
+      5,
+      7
+    ],
+    "other": {
+      "3#5#7": "Speaker B's request for an extension in utterance (2) triggers Speaker A's anger in utterances (3), (5), and (7). Speaker A becomes frustrated due to unmet expectations and the potential delay in completing the task. The neutral tone of Speaker B's request, despite having had ample time, suggests inefficiency and a lack of urgency, leading Speaker A to react with anger and demand immediate completion."
+    }
+  },
+  "va_664_1": {
+    "affected_utterances": [
+      2
+    ],
+    "other": {
+      "2": "The target utterance evokes Speaker B's happiness in utterance (2). Speaker A's offer to share food fosters a sense of connection and camaraderie, leading to positive emotions. The gesture is perceived as kind and generous, evoking gratitude and happiness in Speaker B. Sharing food not only satisfies a physical need but also creates an opportunity for social bonding, making Speaker B feel appreciated and content."
+    }
+  },
+  "tr_7889_3": {
+    "affected_utterances": [
+      4
+    ],
+    "other": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker A's attentive guidance in showing the scarves and asking for Speaker B's opinion creates a supportive shopping environment, making Speaker B feel heard and valued. This positive interaction fosters a sense of satisfaction and enjoyment for Speaker B, as they feel understood and actively involved in finding the right scarf, leading to a pleasant shopping experience."
+    }
+  },
+  "tr_7889_5": {
+    "affected_utterances": [
+      6,
+      10,
+      12
+    ],
+    "other": {
+      "6#10#12": "The target utterance evokes Speaker B's happiness in utterances (6), (10), and (12). Speaker A's suggestion of a heavy wool scarf aligns with Speaker B's need for warmth, fulfilling their preference and making the shopping experience satisfactory. This alignment, combined with a 10% discount, enhances Speaker B's satisfaction, leading to a happy and content demeanor as they finalize the purchase and express appreciation. Speaker A's attentiveness and accommodating behavior contribute to this positive emotional outcome."
+    }
+  },
+  "tr_7889_9": {
+    "affected_utterances": [
+      10,
+      12
+    ],
+    "other": {
+      "10#12": "The target utterance evokes Speaker B's happiness in utterances (10) and (12). Speaker A offers a 10% discount on the scarf, which Speaker B appreciates, leading to a positive response and satisfaction with the purchase. The discount makes Speaker B feel valued and enhances their shopping experience, resulting in cheerful requests to have the scarf wrapped and expressing gratitude."
+    }
+  },
+  "va_86_9": {
+    "affected_utterances": [
+      10
+    ],
+    "other": {
+      "10": "The target utterance evokes Speaker B's happiness in utterance (10). Speaker B feels happy because Speaker A's willingness to compromise indicates openness to getting a pet, even if it's not the one initially desired. The offer to start with hamsters shows Speaker B that their wish for a pet is acknowledged, fostering a sense of being heard and appreciated. This gesture from Speaker A leads to a positive emotional response in Speaker B, as they feel the discussion has reached a mutually agreeable resolution."
+    }
+  },
+  "va_922_5": {
+    "affected_utterances": [
+      6
+    ],
+    "other": {
+      "6": "The target utterance evokes surprise in Speaker B in utterance (6). Speaker B is surprised by Speaker A's frustration and impatience. Speaker A expected a brief shopping trip, but expresses annoyance due to the delay. Speaker B is surprised because they find it unreasonable that Speaker A doesn't understand the time needed to purchase makeup items, highlighting a disconnect between their perspectives."
+    }
+  },
+  "va_315_1": {
+    "affected_utterances": [
+      4,
+      6
+    ],
+    "other": {
+      "4#6": "The target utterance evokes Speaker B's happiness in utterances (4) and (6). Speaker A's gesture of giving flowers and wishing a happy Valentine's Day creates a loving and positive atmosphere, eliciting feelings of happiness in Speaker B. This thoughtful act reassures Speaker B of their shared commitment and affection, strengthening their bond. Speaker B feels valued and cherished, leading them to express reciprocal love and happiness, acknowledging the joy Speaker A brings into their life."
+    }
+  },
+  "va_315_3": {
+    "affected_utterances": [
+      4,
+      6
+    ],
+    "other": {
+      "4#6": "The target utterance evokes Speaker B's happiness in utterances (4) and (6). Speaker A's heartfelt expression of love and commitment, along with the gesture of giving flowers, creates a warm atmosphere, making Speaker B feel cherished and appreciated. This affirmation of enduring love and gratitude fosters a sense of happiness and security in Speaker B, prompting them to respond with happiness and affirm their mutual love and appreciation for the relationship."
+    }
+  },
+  "va_663_4": {
+    "affected_utterances": [
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's surprise in utterance (5). Speaker B's admission of getting lost surprises Speaker A, as it was unexpected. Speaker A's reaction, \"You're kidding!\" shows their astonishment. This reveals that Speaker A did not foresee Speaker B encountering such a difficulty, indicating that the information has shifted Speaker A's emotional state from neutral or curious to surprised."
+    }
+  },
+  "va_663_12": {
+    "affected_utterances": [
+      13
+    ],
+    "other": {
+      "13": "The target utterance evokes Speaker A's surprise in utterance (13). Speaker A is astonished to learn that Speaker B ended up in Grangerfield, a completely different town. This unexpected revelation highlights how far off course Speaker B traveled, which was unforeseen by Speaker A. The significant deviation from the intended route is shocking, leading Speaker A to express surprise at the extent of the wrong turn. Thus, the realization of Speaker B's detour causes Speaker A's emotion of surprise in utterance (13)."
+    }
+  },
+  "va_64_3": {
+    "affected_utterances": [
+      6
+    ],
+    "other": {
+      "6": "The target utterance evokes Speaker B's anger in utterance (6). Speaker A informs Speaker B about an upcoming blackout, which directly impacts Speaker B's plans, as it means their father won't be able to watch \"American Idol.\" This unexpected disruption frustrates Speaker B, leading to anger. Speaker A's neutral delivery of the news inadvertently triggers this negative emotional response, highlighting the inconvenience and disappointment caused by the blackout."
+    }
+  },
+  "va_64_7": {
+    "affected_utterances": [
+      8
+    ],
+    "other": {
+      "8": "The target utterance evokes Speaker B's fear in utterance (8). Speaker A's reminder about the lack of electricity on a hot day prompts Speaker B to realize the absence of air conditioning. This realization triggers fear in Speaker B, as they anticipate discomfort due to the heat. Speaker A's emphasis on the heat and lack of electricity shifts Speaker B's focus from the inconvenience of the blackout to the potential physical discomfort, evoking a fearful response."
+    }
+  },
+  "va_330_5": {
+    "affected_utterances": [
+      6,
+      8
+    ],
+    "other": {
+      "6#8": "The target utterance evokes Speaker B's happiness in utterances (6) and (8). Speaker A's description of the cellphone's advanced features, like typing in message mode and surfing the net, impresses Speaker B, contributing to their excitement and curiosity. Speaker A's enthusiasm positively influences Speaker B, leading them to express happiness and eagerness to learn more. Speaker B's reaction in utterance (8) shows excitement and happiness in response to these advanced capabilities, aligning with the positive sentiment conveyed by Speaker A."
+    }
+  },
+  "va_330_7": {
+    "affected_utterances": [
+      8
+    ],
+    "other": {
+      "8": "The target utterance evokes Speaker B's happiness in utterance (8). Speaker B is impressed and pleased with the extensive features of the new Japanese cell phone described by Speaker A. Initially responding with curiosity, Speaker B's excitement grows as they learn about the phone's functions, especially the voice message capability. Speaker A's enthusiasm about the phone positively influences Speaker B, leading to their expression of happiness and amazement in response to the impressive features."
+    }
+  },
+  "va_439_1": {
+    "affected_utterances": [
+      3,
+      4,
+      6
+    ],
+    "other": {
+      "4#6": "The target utterance evokes Speaker B's sadness in utterances (4) and (6). Speaker A's neutral inquiry triggers a realization of disruption in service timing, evoking responsibility and regret in Speaker B. The urgency and expectation revealed by Speaker A further highlight Speaker B's inability to meet the need, causing sadness due to unmet expectations and potential inconvenience. Speaker B's responses reflect concern and empathy for the situation."
+    },
+    "self": {
+      "3": "The target utterance (1) sets the stage for Speaker A's expectation that their laundry should be ready. This expectation is disrupted in utterance (3) when Speaker B informs them that the laundry will only be ready by the afternoon. This unexpected information leads to Speaker A's surprise, as it conflicts with their travel plans to leave for Japan at 11 in the morning, highlighting the impact of the initial inquiry on their subsequent emotional response."
+    }
+  },
+  "va_439_2": {
+    "affected_utterances": [
+      3,
+      4,
+      6
+    ],
+    "other": {
+      "3": "The target utterance evokes Speaker A's surprise in utterance (3). Speaker B's statement that the laundry will be ready by the afternoon conflicts with Speaker A's travel plans, as Speaker A is leaving for Japan at 11 in the morning. This unexpected information disrupts Speaker A's assumption of retrieving the laundry before departure, leading to surprise due to the timing mismatch and impending travel commitments, likely causing inconvenience or stress."
+    },
+    "self": {
+      "4#6": "The target utterance leads to Speaker B's sadness in utterances (4) and (6). Initially neutral, Speaker B states the laundry will be ready by the afternoon. However, upon learning of Speaker A's urgent need to leave for Japan, Speaker B's emotions shift to sadness. This change arises from their inability to meet Speaker A's expectations, causing inconvenience. Speaker B expresses regret and empathy, acknowledging their inability to fulfill the request by the desired time."
+    }
+  },
+  "tr_7823_4": {
+    "affected_utterances": [
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's sadness in utterance (5). Speaker B's neutral question about sleep allows Speaker A to continue discussing their symptoms, highlighting their health concerns. This focus on poor sleep directly ties to Speaker A's existing sadness and worry about their illness. Speaker B's neutral inquiry doesn't alleviate Speaker A's worries; instead, it provides an opportunity for Speaker A to further express their distress, maintaining or possibly intensifying their sadness."
+    }
+  },
+  "va_607_1": {
+    "affected_utterances": [
+      2
+    ],
+    "other": {
+      "2": "The target utterance evokes Speaker B's sadness in utterance (2). Speaker A's neutral and polite inquiry about the business trip prompts Speaker B to reflect on their recent negative experience. This reflection on what seems to have been a difficult or frustrating trip evokes sadness and disappointment in Speaker B, which they express by describing the trip as a nightmare. Speaker A's question inadvertently brings these unpleasant emotions to the surface for Speaker B."
+    }
+  },
+  "va_926_5": {
+    "affected_utterances": [
+      6
+    ],
+    "other": {
+      "6": "The target utterance evokes sadness in Speaker B in utterance (6). Speaker A's question, \"Can it keep going?\" indicates a desire for a solution, but Speaker B realizes they cannot fulfill this due to the flat tire. This situation triggers feelings of sadness and helplessness in Speaker B, as they must suggest that Speaker A find another taxi, leaving Speaker B feeling inadequate as a service provider."
+    }
+  },
+  "va_428_2": {
+    "affected_utterances": [
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's happiness in utterance (5). Speaker B's description of the room, emphasizing its spaciousness, the presence of a drawing room, and a scenic view, positively influences Speaker A. This appealing portrayal, along with the reassurance about a bathroom, excites Speaker A, leading to their expression of happiness and eagerness to visit the room in person."
+    }
+  },
+  "va_428_4": {
+    "affected_utterances": [
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's happiness in utterance (5), influenced by Speaker B's informative response. Despite the lack of a bathroom in the room, Speaker B reassures Speaker A by mentioning the availability of one downstairs. This reassurance, along with positive details about the room's size and scenic view, makes Speaker A feel optimistic and eager to visit, evoking happiness and interest."
+    }
+  },
+  "va_428_8": {
+    "affected_utterances": [
+      9
+    ],
+    "other": {
+      "9": "The target utterance evokes happiness in Speaker A in utterance (9). Speaker A feels happy as they warmly welcome Speaker B into their home. Speaker B's mention of having called earlier sets a positive tone for their meeting, creating an expectation of a friendly and pleasant visit, leading Speaker A to express happiness when inviting Speaker B inside."
+    }
+  },
+  "va_428_13": {
+    "affected_utterances": [
+      14
+    ],
+    "other": {
+      "14": "The target utterance evokes Speaker B's happiness in utterance (14). Speaker B's happiness is influenced by Speaker A's information about the separate lavatory room, which enhances the room's appeal. This detail complements the positive aspects Speaker B has already noted, such as comfort and the scenic view. Speaker A's neutral yet informative response reassures Speaker B about the practicality and convenience of the living arrangement, leading to Speaker B's enthusiasm and readiness to move in."
+    }
+  },
+  "va_428_15": {
+    "affected_utterances": [
+      16
+    ],
+    "other": {
+      "16": "The target utterance evokes Speaker B's happiness in utterance (16). Speaker A's reply, \"Anytime you like,\" offers Speaker B the flexibility to decide when to move in, likely resulting in satisfaction and joy. This open-ended invitation gives Speaker B a sense of control over their situation, leading to a positive and happy reaction. Thus, Speaker A's accommodating response directly contributes to Speaker B's happiness in utterance (16)."
+    }
+  },
+  "va_410_11": {
+    "affected_utterances": [
+      12
+    ],
+    "other": {
+      "12": "The target utterance evokes Speaker B's happiness in utterance (12). Speaker B feels happy because Speaker A agrees to stay a few more minutes, showing care and consideration for Speaker B's loneliness. Despite Speaker A's initial focus on work, their willingness to adjust plans provides emotional support and acknowledgment. This gesture demonstrates that Speaker A values Speaker B, evoking a sense of love and fulfillment in Speaker B, leading to their response of happiness."
+    }
+  },
+  "va_410_13": {
+    "affected_utterances": [
+      14
+    ],
+    "other": {
+      "14": "The target utterance evokes Speaker B's happiness in utterance (14). Speaker A's promise to spend more time with Speaker B demonstrates care and commitment, addressing Speaker B's earlier feelings of loneliness and sadness. This assurance makes Speaker B feel valued and appreciated, resulting in happiness. Consequently, Speaker B expresses gratitude, reflecting their contentment and relief that their emotional needs for companionship and attention are being acknowledged."
+    }
+  },
+  "va_227_1": {
+    "affected_utterances": [
+      2,
+      4
+    ],
+    "other": {
+      "2#4": "The target utterance evokes Speaker B's happiness in utterances (2) and (4). Speaker A's warm and professional introduction as their waitress creates a welcoming atmosphere, contributing to Speaker B's excitement and positive anticipation about dining at the restaurant. This friendly interaction aligns with Speaker B's excitement, making them feel pleased and looking forward to the dining experience, thus evoking happiness and gratitude."
+    }
+  },
+  "va_227_3": {
+    "affected_utterances": [
+      4
+    ],
+    "other": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker A's offer to order an appetizer before the main course creates a courteous and attentive interaction, enhancing Speaker B's anticipation and enjoyment of the dining experience. Speaker B's positive response about the appetizers reflects their happiness. The friendly service implied by Speaker A's question boosts Speaker B's positive mood, making them feel well-cared-for and valued, ultimately increasing their happiness."
+    }
+  },
+  "va_227_9": {
+    "affected_utterances": [
+      10
+    ],
+    "other": {
+      "10": "The target utterance evokes Speaker B's happiness in utterance (10). Speaker A's suggestion of a discounted appetizer positively impacts Speaker B's emotions by offering the opportunity to try more dishes and demonstrating attentive service. This thoughtful gesture creates happiness for Speaker B, who eagerly agrees to add onion rings to their order."
+    }
+  },
+  "va_835_3": {
+    "affected_utterances": [
+      4,
+      6
+    ],
+    "other": {
+      "4#6": "The target utterance evokes Speaker B's happiness in utterances (4) and (6). Speaker A's suggestion of the dry red wine, along with the positive comment about it not causing negative effects, intrigues Speaker B. This recommendation raises Speaker B's expectations and interest, leading to their expression of happiness when they decide to try the wine and when they receive it. Speaker A's positive endorsement and promise of a good experience directly influence Speaker B's decision and emotional response, resulting in gratitude and satisfaction."
+    }
+  },
+  "va_76_2": {
+    "affected_utterances": [
+      3
+    ],
+    "other": {
+      "3": "The target utterance evokes Speaker A's anger in utterance (3). Speaker B's expression of worry and the mention of not seeing any cars for almost an hour intensify Speaker A's frustration. Already angry due to being stuck and the ongoing snowfall, Speaker A feels more helpless. Speaker B's neutral yet concerning statement exacerbates Speaker A's sense of urgency and anger, as the lack of help and worsening weather create an overwhelming situation."
+    }
+  },
+  "va_76_8": {
+    "affected_utterances": [
+      15
+    ],
+    "other": {
+      "15": "The target utterance affects Speaker A by evoking happiness in utterance (15). Initially frustrated and concerned about being stuck, Speaker A finds hope and calm in Speaker B's practical advice on conserving energy. This guidance offers a clear plan, transforming Speaker A's emotional state from frustration to happiness, as they feel equipped to manage the situation effectively."
+    }
+  },
+  "va_76_10": {
+    "affected_utterances": [
+      15
+    ],
+    "other": {
+      "15": "The target utterance evokes happiness in Speaker A in utterance (15). Speaker B's advice on conserving energy offers Speaker A a practical solution, instilling hope and relief. By outlining a plan to manage the car's resources, Speaker B provides a way to maintain warmth and safety, reducing Speaker A's stress and uncertainty. This reassurance and the prospect of a manageable situation evoke happiness in Speaker A, as they now have a clear course of action."
+    }
+  },
+  "va_76_14": {
+    "affected_utterances": [
+      15
+    ],
+    "other": {
+      "15": "The target utterance evokes happiness in Speaker A in utterance (15). Speaker B's practical advice on conserving energy provides Speaker A with a sense of hope and relief. By offering a concrete plan to manage the car's gas and energy, Speaker B instills a sense of control and comfort, alleviating some of Speaker A's anxiety and frustration, resulting in happiness."
+    }
+  },
+  "va_76_18": {
+    "affected_utterances": [
+      19
+    ],
+    "other": {
+      "19": "The target utterance evokes Speaker A's surprise in utterance (19). Speaker B's statement about being stranded for days in a snowstorm introduces an unexpected and alarming possibility to Speaker A. This catches Speaker A off guard, leading to a reaction of surprise. Speaker A's response reflects the sudden realization of their predicament's gravity, emphasizing the importance of having food supplies. Speaker B's neutral delivery amplifies the surprise for Speaker A, as they hadn't anticipated such a prolonged situation."
+    }
+  },
+  "va_856_2": {
+    "affected_utterances": [
+      3,
+      5
+    ],
+    "other": {
+      "3#5": "The target utterance evokes Speaker A's surprise in utterances (3) and (5). Speaker B's revelation of the athlete's disqualification contradicts Speaker A's expectations, leading to surprise and confusion. Speaker A, believing the athlete to be talented and a strong contender, is caught off guard by this unexpected news. This discrepancy between expectations and reality amplifies Speaker A's emotional reaction, prompting further inquiries and disbelief about the disqualification and drug use."
+    }
+  },
+  "va_856_4": {
+    "affected_utterances": [
+      5
+    ],
+    "other": {
+      "5": "The target utterance evokes Speaker A's surprise in utterance (5). Initially confused about the athlete's loss, Speaker A learns from Speaker B that drug problems led to disqualification. This revelation contradicts Speaker A's perception of the athlete's talent and chances, intensifying their surprise and disbelief. Consequently, this unexpected information prompts further questions about the drug issue."
+    }
+  },
+  "va_710_6": {
+    "affected_utterances": [
+      9
+    ],
+    "other": {
+      "9": "The target utterance evokes Speaker A's happiness in utterance (9). Initially anxious and fearful about the urgent need for dry cleaning, Speaker A finds reassurance in Speaker B's feasible solution, despite some limitations. This alleviates Speaker A's anxiety, leading to relief and gratitude. Consequently, Speaker A expresses happiness and secrecy in utterance (9), appreciating Speaker B's help and the discreet handling of the situation."
+    }
+  },
+  "va_882_2": {
+    "affected_utterances": [
+      3
+    ],
+    "other": {
+      "3": "The target utterance evokes Speaker A's happiness in utterance (3). Speaker B suggests Barbie dolls as a gift idea for Speaker A's niece, which is warmly received. Speaker A sees it as the perfect gift solution, resulting in their expression of happiness. This positive emotional response is due to the helpfulness and suitability of Speaker B's suggestion, fulfilling Speaker A's needs and sparking their eagerness to see the doll."
+    }
+  },
+  "va_882_6": {
+    "affected_utterances": [
+      7,
+      12
+    ],
+    "other": {
+      "7": "The target utterance evokes Speaker A's happiness in utterance (7). Speaker A responds with happiness in utterance (7) \"That's perfect. Let me have her\" due to Speaker B's information about the cost of the Digital Barbie. Speaker B's disclosure of a price likely within Speaker A's budget contributes to Speaker A's satisfaction and excitement about purchasing the gift. The ease of finding an item they like at a reasonable price further enhances Speaker A's joy, leading to their enthusiastic decision to buy the Barbie. Thus, Speaker B's neutral revelation evokes happiness in Speaker A by fulfilling their desires for an ideal gift at a favorable cost."
+    },
+    "self": {
+      "12": "The target utterance, where Speaker B states the price of the Barbie doll, sets the stage for a smooth transaction. Speaker B's neutral tone is met positively by Speaker A, leading to a successful sale. This positive interaction culminates in Speaker B's happiness in utterance (12), as they express gratitude while handing over the change and receipt, indicating satisfaction with the transaction's outcome."
+    }
+  },
+  "va_882_11": {
+    "affected_utterances": [
+      12
+    ],
+    "other": {
+      "12": "The target utterance evokes Speaker B's happiness in utterance (12). Speaker A's decision to pay in cash indicates a smooth and straightforward transaction, which is often appreciated in retail settings. This ease of transaction likely enhances Speaker B's sense of satisfaction and efficiency. Consequently, Speaker B's happiness in utterance (12) reflects the successful completion of the sale and the positive interaction with Speaker A, contributing to Speaker B's positive emotional state."
+    }
+  },
+  "tr_7847_3": {
+    "affected_utterances": [
+      4
+    ],
+    "other": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker A's comment on the ease and speed of using Paypal conveys satisfaction and accomplishment. Speaker B, as a friend, shares in this joy, acknowledging both the benefits and potential risks. Speaker B's happiness arises from celebrating Speaker A's success and appreciating the efficiency of the system Speaker A mastered."
+    }
+  },
+  "tr_7847_5": {
+    "affected_utterances": [
+      8
+    ],
+    "other": {
+      "8": "The target utterance evokes happiness in Speaker B in utterance (8). Speaker A's announcement about bidding on a digital video camera intrigues Speaker B, who acknowledges the potential risk involved. Despite the concern, Speaker B appreciates Speaker A's adventurous approach to bidding. This admiration for Speaker A's willingness to take risks evokes happiness in Speaker B, leading to their supportive wish of good luck."
+    }
+  },
+  "tr_7847_7": {
+    "affected_utterances": [
+      8
+    ],
+    "other": {
+      "8": "The target utterance evokes Speaker B's happiness in utterance (8). Speaker A's revelation about the bid amount and condition of the camera triggers mixed emotions in Speaker B. While Speaker B is cautious about the risks of such a purchase, they admire Speaker A's enthusiasm and adventurous spirit, which elicits a positive reaction. Speaker A's willingness to take risks is appreciated by Speaker B, who expresses happiness and support with a good luck wish."
+    }
+  },
+  "va_727_9": {
+    "affected_utterances": [
+      10
+    ],
+    "other": {
+      "10": "The target utterance evokes Speaker B's surprise in utterance (10). Speaker A's comment about the show being breathtaking and their question about the source of the snow catches Speaker B off guard. Speaker B is surprised because they assume the process of making snow at a ski resort is common knowledge. Speaker A's lack of awareness on this topic leads to Speaker B's unexpected reaction, as they did not anticipate such a basic question from Speaker A. This surprise is reflected in Speaker B's incredulous response."
+    }
+  },
+  "va_727_14": {
+    "affected_utterances": [
+      15
+    ],
+    "other": {
+      "15": "The target utterance evokes Speaker A's happiness in utterance (15). Speaker B's reassurance about the ski show's environmental efforts influences Speaker A's emotions. By addressing potential pollution concerns, Speaker B's neutral response alleviates any environmental guilt Speaker A might have felt. This reassurance allows Speaker A to feel more comfortable and positive about skiing, leading to an expression of happiness and eagerness to enjoy the activity without worry."
+    }
+  },
+  "va_848_3": {
+    "affected_utterances": [
+      4
+    ],
+    "other": {
+      "4": "The target utterance evokes Speaker B's happiness in utterance (4). Speaker A's offer to deliver the mattress directly addresses Speaker B's needs, leading to feelings of happiness and appreciation. When an offer is helpful and aligns with one's desires, it often results in relief and satisfaction. Speaker B's response shows they are pleased with the convenience provided by Speaker A's offer, thus expressing happiness."
+    }
+  },
+  "va_848_11": {
+    "affected_utterances": [
+      12
+    ],
+    "other": {
+      "12": "The target utterance evokes Speaker B's happiness in utterance (12). Speaker B expresses happiness in response to Speaker A's confirmation that the mattress will be delivered at the requested time of 12 o'clock. This assurance fulfills Speaker B's needs and expectations, leading to a positive emotional reaction. The satisfaction and relief from having their request accommodated is reflected in Speaker B's expression of gratitude and happiness."
+    }
+  },
+  "tr_7727_3": {
+    "affected_utterances": [
+      7
+    ],
+    "self": {
+      "7": "The target utterance (3) reflects Speaker A's neutral acknowledgment of their mistake. This acknowledgment sets the stage for a positive emotional shift. As Speaker B provides clear directions, Speaker A's initial neutrality transforms into happiness and gratitude, evident in utterance (7). The target utterance indirectly influences this emotional change by allowing Speaker A to accept help, leading to their expression of thanks."
+    }
+  },
+  "va_315_2": {
+    "affected_utterances": [
+      4,
+      6
+    ],
+    "self": {
+      "4#6": "The target utterance evokes Speaker B's happiness in utterances (4) and (6). Initially, Speaker B's response is neutral, appreciating the flowers' beauty and smell. However, the Valentine's Day context and Speaker A's heartfelt gesture gradually shift Speaker B's emotions toward happiness. By utterance (4), Speaker B expresses love and devotion, and by utterance (6), they openly express happiness and willingness to do anything for their partner, acknowledging the joy Speaker A brings into their life."
+    }
+  },
+  "va_882_1": {
+    "affected_utterances": [
+      3
+    ],
+    "self": {
+      "3": "The target utterance sets the stage for Speaker A's emotional journey. Initially neutral, Speaker A's request for a gift leads to happiness in utterance (3) when Speaker B suggests Barbie dolls. This suggestion perfectly aligns with Speaker A's needs, resulting in satisfaction and excitement. The successful resolution of their search for a suitable gift transforms Speaker A's emotion from neutrality to happiness, driven by Speaker B's helpful suggestion."
+    }
+  },
+  "va_727_13": {
+    "affected_utterances": [
+      15
+    ],
+    "self": {
+      "15": "The target utterance reflects Speaker A's concern about the environmental impact of snowmaking. This concern is addressed by Speaker B's reassurance that efforts are being made to minimize pollution. Consequently, Speaker A's worries are alleviated, allowing them to express happiness in utterance (15) by suggesting they go skiing. The dialogue with Speaker B positively influences Speaker A's emotions, transitioning from concern to happiness, as they feel assured and ready to enjoy skiing responsibly."
+    }
+  },
+  "va_848_6": {
+    "affected_utterances": [
+      12
+    ],
+    "self": {
+      "12": "The target utterance, where Speaker B requests a delivery for the next day, sets the stage for their emotional response. Initially neutral, this request leads to happiness in utterance (12) when Speaker A confirms the delivery can be made as requested. The fulfillment of Speaker B's needs transforms their emotional state from neutrality to happiness, highlighting the positive impact of having their request met."
+    }
+  },
+  "va_848_8": {
+    "affected_utterances": [
+      12
+    ],
+    "self": {
+      "12": "The target utterance, where Speaker B requests a delivery at 12 o'clock, sets the stage for their subsequent emotional response. Initially neutral, this request becomes a source of happiness in utterance (12) when Speaker A confirms the delivery time. The successful arrangement fulfills Speaker B's needs, leading to gratitude and satisfaction. This demonstrates how the target utterance influences Speaker B's emotional state, transitioning from neutrality to happiness and appreciation upon receiving a positive response."
+    }
+  }
+}
